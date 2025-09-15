@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CalculatorButtonBase" parent="Widget.Material3.Button">
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:elevation">8dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="cornerRadius">20dp</item>
+    </style>
+    <style name="CalculatorButtonPrimary" parent="CalculatorButtonBase">
+        <item name="android:backgroundTint">#333333</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+    <style name="CalculatorButtonSecondary" parent="CalculatorButtonBase">
+        <item name="android:backgroundTint">#9a9a9a</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+    <style name="CalculatorButtonOperator" parent="CalculatorButtonBase">
+        <item name="android:backgroundTint">#29cc5b</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+    <style name="CalculatorButtonEquals" parent="CalculatorButtonBase">
+        <item name="android:backgroundTint">#1fb474</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+</resources>
